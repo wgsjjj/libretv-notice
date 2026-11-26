@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "updated": "2026-11-05 16:35:00",
+  "updated": "2026-11-26 14:15:00",
   "items": [
     {
       "id": "wechat-2026-11",
@@ -9,6 +9,11 @@
       "level": "danger",
       "popup": true,
       "image": "wechat-qr.png"
+    },
+    {
+      "id": "vip-pwd-2026-11",
+      "text": "VIP 订阅源密码请前往公众号《W.技术站》免费获取，输入密码即可启用。",
+      "level": "info"
     },
     {
       "id": "no-gambling",
