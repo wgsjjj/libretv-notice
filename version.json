@@ -1,7 +1,7 @@
 {
-  "version": "4.2.43",
-  "code": 472,
-  "notes": "在线更新与国内镜像加速；浅色主题可读性修复。",
-  "url": "https://github.com/wgsjjj/LibreTV-AndroidTV/releases/download/v4.2.43/WBOX-v4.2.43.apk",
-  "size": 28137892
+  "version": "4.2.44",
+  "code": 473,
+  "notes": "手机端豆瓣首页改用新版版式；修复切换分类错配、刷新卡住等问题。",
+  "url": "https://github.com/wgsjjj/LibreTV-AndroidTV/releases/download/v4.2.44/WBOX-v4.2.44.apk",
+  "size": 28133455
 }
