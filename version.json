@@ -1,1 +1,1 @@
-{"version": "4.2.49", "code": 478, "notes": "TV 大海报不再黑屏、详情页选集可点、拼音搜索能用；手机端补上详情页连播和画面比例切换。", "url": "https://github.com/wgsjjj/LibreTV-AndroidTV/releases/download/v4.2.49/WBOX-v4.2.49.apk", "size": 28152883}
+{"version": "4.2.50", "code": 479, "notes": "大海报背景保证有图（三级兜底 + 3 秒超时），高清改为 IMDb 与豆瓣并行，新剧从 8~10 秒降到 2~3 秒。", "url": "https://github.com/wgsjjj/LibreTV-AndroidTV/releases/download/v4.2.50/WBOX-v4.2.50.apk", "size": 28153116}
