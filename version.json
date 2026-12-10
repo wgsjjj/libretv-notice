@@ -1,1 +1,1 @@
-{"version": "4.2.46", "code": 475, "notes": "豆瓣与 IMDb 海报修复；图片加载失败自动重试；详情页出过的图主页不再空白。", "url": "https://github.com/wgsjjj/LibreTV-AndroidTV/releases/download/v4.2.46/WBOX-v4.2.46.apk", "size": 28133791}
+{"version": "4.2.47", "code": 476, "notes": "TV 端大海报加载提速：采集站横版剧照直接用，不再等外部资料链。", "url": "https://github.com/wgsjjj/LibreTV-AndroidTV/releases/download/v4.2.47/WBOX-v4.2.47.apk", "size": 28133315}
