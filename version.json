@@ -1,1 +1,1 @@
-{"version": "4.2.50", "code": 479, "notes": "大海报背景保证有图（三级兜底 + 3 秒超时），高清改为 IMDb 与豆瓣并行，新剧从 8~10 秒降到 2~3 秒。", "url": "https://github.com/wgsjjj/LibreTV-AndroidTV/releases/download/v4.2.50/WBOX-v4.2.50.apk", "size": 28153116}
+{"version": "4.2.51", "code": 480, "notes": "画面比例可以自由来回切了（填充→适应不再卡死），档位改为 适应/拉伸/填充/16:9/4:3，投屏按钮换新样式。", "url": "https://github.com/wgsjjj/LibreTV-AndroidTV/releases/download/v4.2.51/WBOX-v4.2.51.apk", "size": 28155099}
