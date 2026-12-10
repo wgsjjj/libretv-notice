@@ -1,7 +1,1 @@
-{
-  "version": "4.2.45",
-  "code": 474,
-  "notes": "电视端轮播大图固定为第一个分类；修复海报兜底排队超时与滑动后图片消失。",
-  "url": "https://github.com/wgsjjj/LibreTV-AndroidTV/releases/download/v4.2.45/WBOX-v4.2.45.apk",
-  "size": 28133790
-}
+{"version": "4.2.46", "code": 475, "notes": "豆瓣与 IMDb 海报修复；图片加载失败自动重试；详情页出过的图主页不再空白。", "url": "https://github.com/wgsjjj/LibreTV-AndroidTV/releases/download/v4.2.46/WBOX-v4.2.46.apk", "size": 28133791}
