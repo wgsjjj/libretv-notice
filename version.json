@@ -1,7 +1,7 @@
 {
-  "version": "4.2.41",
-  "code": 470,
-  "notes": "占位：由发版流程更新为最新版本。",
-  "url": "",
-  "size": 28090235
+  "version": "4.2.43",
+  "code": 472,
+  "notes": "在线更新与国内镜像加速；浅色主题可读性修复。",
+  "url": "https://github.com/wgsjjj/LibreTV-AndroidTV/releases/download/v4.2.43/WBOX-v4.2.43.apk",
+  "size": 28137892
 }
