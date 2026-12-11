@@ -1,1 +1,1 @@
-{"version": "4.2.56", "code": 485, "notes": "新增「画质设置」：13 档预设 + 8 项调节，双端都能用，调参数实时生效。", "url": "https://github.com/wgsjjj/LibreTV-AndroidTV/releases/download/v4.2.56/WBOX-v4.2.56.apk", "size": 28238461}
+{"version": "4.2.58", "code": 487, "notes": "内置订阅换到 cnb 自建仓库（点播 14 站 / 体育 4 站），解码新增 FFmpeg 视频软解。", "url": "https://github.com/wgsjjj/LibreTV-AndroidTV/releases/download/v4.2.58/WBOX-v4.2.58.apk", "size": 28241102}
