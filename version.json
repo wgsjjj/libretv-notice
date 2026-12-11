@@ -1,1 +1,1 @@
-{"version": "4.2.54", "code": 483, "notes": "新增「视轨」选择：列出每条视频轨的分辨率与编码，可锁定也可交回自动。", "url": "https://github.com/wgsjjj/LibreTV-AndroidTV/releases/download/v4.2.54/WBOX-v4.2.54.apk", "size": 28166497}
+{"version": "4.2.56", "code": 485, "notes": "新增「画质设置」：13 档预设 + 8 项调节，双端都能用，调参数实时生效。", "url": "https://github.com/wgsjjj/LibreTV-AndroidTV/releases/download/v4.2.56/WBOX-v4.2.56.apk", "size": 28238461}
