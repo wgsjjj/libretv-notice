@@ -1,1 +1,1 @@
-{"version": "4.2.61", "code": 490, "notes": "修复进度条在走但画面全黑（PlayerView 遮黑层未揭开）；画质面板按蜂蜜源码重做布局与参数。", "url": "https://github.com/wgsjjj/LibreTV-AndroidTV/releases/download/v4.2.61/WBOX-v4.2.61.apk", "size": 28277405}
+{"version": "4.2.62", "code": 491, "notes": "手机端画质面板不再铺满整屏（宽度上限 560dp、高度按内容收缩）；两端画质配色常量收敛到共用文件。", "url": "https://github.com/wgsjjj/LibreTV-AndroidTV/releases/download/v4.2.62/WBOX-v4.2.62.apk", "size": 28277498}
