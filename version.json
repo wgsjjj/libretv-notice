@@ -1,1 +1,1 @@
-{"version": "4.2.52", "code": 481, "notes": "画面比例算反了修好了（拉伸切回适应不再被压成竖缝），尺寸晚到也会自动补算。", "url": "https://github.com/wgsjjj/LibreTV-AndroidTV/releases/download/v4.2.52/WBOX-v4.2.52.apk", "size": 28154845}
+{"version": "4.2.53", "code": 482, "notes": "画面档位照蜂蜜对齐：填充=撑满、裁剪=放大切边，去掉了重复的拉伸。", "url": "https://github.com/wgsjjj/LibreTV-AndroidTV/releases/download/v4.2.53/WBOX-v4.2.53.apk", "size": 28155033}
