@@ -1,1 +1,1 @@
-{"version": "4.2.51", "code": 480, "notes": "画面比例可以自由来回切了（填充→适应不再卡死），档位改为 适应/拉伸/填充/16:9/4:3，投屏按钮换新样式。", "url": "https://github.com/wgsjjj/LibreTV-AndroidTV/releases/download/v4.2.51/WBOX-v4.2.51.apk", "size": 28155099}
+{"version": "4.2.52", "code": 481, "notes": "画面比例算反了修好了（拉伸切回适应不再被压成竖缝），尺寸晚到也会自动补算。", "url": "https://github.com/wgsjjj/LibreTV-AndroidTV/releases/download/v4.2.52/WBOX-v4.2.52.apk", "size": 28154845}
