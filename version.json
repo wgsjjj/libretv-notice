@@ -1,1 +1,1 @@
-{"version": "4.2.62", "code": 491, "notes": "手机端画质面板不再铺满整屏（宽度上限 560dp、高度按内容收缩）；两端画质配色常量收敛到共用文件。", "url": "https://github.com/wgsjjj/LibreTV-AndroidTV/releases/download/v4.2.62/WBOX-v4.2.62.apk", "size": 28277498}
+{"version": "4.2.72", "code": 501, "notes": "画质切档即时生效、退出播放归零；手机端补解码方式；修 FFmpeg 软解闪退、详情页连播、线路乱跳、选集失效。", "url": "https://github.com/wgsjjj/LibreTV-AndroidTV/releases/download/v4.2.72/WBOX-v4.2.72.apk", "size": 28361435}
