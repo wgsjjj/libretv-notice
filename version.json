@@ -1,7 +1,7 @@
 {
-  "version": "4.2.146",
-  "code": 575,
-  "notes": "电视端央视频界面恢复电视原生风格；换台流式解密+邻台预取，换台延迟约2秒降到0.2~0.8秒；直链缓存45分钟与403重铸；海报缓存/站点主页快照落盘；订阅坏jar强制重下。",
-  "url": "https://github.com/wgsjjj/LibreTV-AndroidTV/releases/download/v4.2.146/WBOX-v4.2.146.apk",
-  "size": 30029832
+  "version": "4.2.147",
+  "code": 576,
+  "notes": "电视端详情页「其他资源站」改为点「换源」才搜索，进页不再自动并发搜索；修复直播台标缓存因HTTP缓存头校验每次进页逐个回源的问题，台标整屏秒开。",
+  "url": "https://github.com/wgsjjj/LibreTV-AndroidTV/releases/download/v4.2.147/WBOX-v4.2.147.apk",
+  "size": 30030584
 }
