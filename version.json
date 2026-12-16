@@ -1,7 +1,7 @@
 {
-  "version": "4.2.150",
-  "code": 579,
-  "notes": "修复手机端站点主页切换站点后部分分类不加载内容、以及切分类一直显示上一分类海报的问题：换站只探目标站并延后状态赋值避免竞态，命中缓存时正确初始化主页状态，切分类每次只请求一次、有内容即缓存住。",
-  "url": "https://github.com/wgsjjj/LibreTV-AndroidTV/releases/download/v4.2.150/WBOX-v4.2.150.apk",
-  "size": 30032673
+  "version": "4.2.152",
+  "code": 581,
+  "notes": "点播画面尺寸精简为适应/填充/裁剪三档，删掉会引发切换错乱的固定比例档，三档全走播放器原生 resizeMode（TV/手机/央视频同步）；手机选站弹窗改为按订阅里的固定顺序显示，不再按搜索命中次数乱排。",
+  "url": "https://github.com/wgsjjj/LibreTV-AndroidTV/releases/download/v4.2.152/WBOX-v4.2.152.apk",
+  "size": 30033533
 }
