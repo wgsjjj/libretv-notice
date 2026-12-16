@@ -1,7 +1,7 @@
 {
-  "version": "4.2.147",
-  "code": 576,
-  "notes": "电视端详情页「其他资源站」改为点「换源」才搜索，进页不再自动并发搜索；修复直播台标缓存因HTTP缓存头校验每次进页逐个回源的问题，台标整屏秒开。",
-  "url": "https://github.com/wgsjjj/LibreTV-AndroidTV/releases/download/v4.2.147/WBOX-v4.2.147.apk",
-  "size": 30030584
+  "version": "4.2.150",
+  "code": 579,
+  "notes": "修复手机端站点主页切换站点后部分分类不加载内容、以及切分类一直显示上一分类海报的问题：换站只探目标站并延后状态赋值避免竞态，命中缓存时正确初始化主页状态，切分类每次只请求一次、有内容即缓存住。",
+  "url": "https://github.com/wgsjjj/LibreTV-AndroidTV/releases/download/v4.2.150/WBOX-v4.2.150.apk",
+  "size": 30032673
 }
