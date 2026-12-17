@@ -1,7 +1,7 @@
 {
-  "version": "4.2.152",
-  "code": 581,
-  "notes": "点播画面尺寸精简为适应/填充/裁剪三档，删掉会引发切换错乱的固定比例档，三档全走播放器原生 resizeMode（TV/手机/央视频同步）；手机选站弹窗改为按订阅里的固定顺序显示，不再按搜索命中次数乱排。",
-  "url": "https://github.com/wgsjjj/LibreTV-AndroidTV/releases/download/v4.2.152/WBOX-v4.2.152.apk",
-  "size": 30033533
+  "version": "4.2.153",
+  "code": 582,
+  "notes": "修复手机端切换到影探等 jar 站点后分类一直加载不出、顶部大海报仍显示上一个站点的问题：调用 spider 前还原 ext 中被转义的斜杠（避免拼出畸形 host）；分类返回 0 条时记录原始返回并重建运行时（清空 jar 静态 cookie/host 缓存）重试一次；空结果不再写入会话缓存；换站时同步清掉旧站海报与列表，推荐位改用新站首分类兜底。",
+  "url": "https://github.com/wgsjjj/LibreTV-AndroidTV/releases/download/v4.2.153/WBOX-v4.2.153.apk",
+  "size": 30034187
 }
